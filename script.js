@@ -62,7 +62,7 @@ const projetos = [
     status: 'academico',
     statusLabel: 'acadêmico',
     desc: 'Sistema de gestão hospitalar construído para estudar concorrência na prática: fila de mensagens com Redis, bloqueio otimista em atualizações simultâneas e broadcast em tempo real via WebSocket.',
-    tags: ['Java', 'Spring Boot', 'Redis', 'WebSocket', 'PostgreSQL'],
+    tags: ['Java', 'Spring Boot', 'Redis', 'WebSocket', 'PostgreSQL', 'Docker Compose', 'Nginx'],
     metric: null, metricLabel: null,
     link: 'https://github.com/dev-lucasvsc/hospital-management-system',
     linkLabel: 'ver repositório',
@@ -85,7 +85,7 @@ const projetos = [
     statusLabel: 'produção · corporativo',
     desc: 'Automação de processos fiscais usada internamente pela empresa. Criada para um sistema legado sem API disponível, controlando diretamente a interface gráfica.',
     tags: ['Python', 'pyautogui', 'tkinter', 'SQLite'],
-    metric: null, metricLabel: null,
+    metric: '2h+', metricLabel: 'de trabalho manual poupadas por dia',
     link: 'https://github.com/dev-lucasvsc/Automacao-Objtetiva',
     linkLabel: 'ver repositório',
     filtros: ['producao']
